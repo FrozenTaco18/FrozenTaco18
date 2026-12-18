@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey all, I'm FrozenTaco18
 
-<!--
-**FrozenTaco18/FrozenTaco18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+iOS developer who enjoys coffee
 
-Here are some ideas to get you started:
+> Hello world, I'm a software architect. Open to collaborations. Coding in Swift. Never far from kayaking. 📚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Python` · `JavaScript` · `C & Linux` · `Dart` · `TypeScript & Next.js`
+
+### Fun fact
+
+- ⚡ I name my servers after Greek gods.
+
+### On my radar
+
+- side projects
+- CSS
+- side projects
+
+### Who am I
+
+- 🌱 Learning Estonian and Portuguese
+- 💬 Ask me about distributed systems
+
+### Spoken languages
+
+- Learning Lithuanian & Bulgarian
+
+_Thanks for reading — feel free to look around._
